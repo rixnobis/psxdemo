@@ -1,7 +1,9 @@
--m32
 -std=c++20
--fcoroutines-ts
+-march=mips1
+-mabi=32
+-ffreestanding
+-fno-builtin
 -I.
 -Ithird_party/nugget
--Ithird_party/EASTL/include
--Ithird_party/EABase/include/Common
+-Ithird_party/nugget/third_party/EASTL/include
+-Ithird_party/nugget/third_party/EABase/include/Common

@@ -1,0 +1,4 @@
+# compile_flags.txt has the flags. clangd asks this compiler for its headers only when
+# started with --query-driver, see .vscode/settings.json.
+CompileFlags:
+  Compiler: mipsel-none-elf-g++

@@ -20,6 +20,10 @@ make PS1PACKER=/path/to/ps1-packer
 This writes `demo.ps-exe`. If your compiler is called `mipsel-none-elf-gcc`, add
 `PREFIX=mipsel-none-elf FORMAT=elf32-littlemips`.
 
+clangd works without setting anything up: `compile_flags.txt` and `.clangd` have the flags. It needs the submodules,
+`mipsel-none-elf-g++` on `PATH` (a link to `mipsel-linux-gnu-g++` with that name will do),
+and an editor that passes `--query-driver=**/mipsel-*-g*` to clangd, as `.vscode/` does.
+
 ## Credits
 
 - Code and design: Nicolas "Pixel" Noble
